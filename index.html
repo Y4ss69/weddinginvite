@@ -178,7 +178,6 @@
                 </button>
             </div>
 
-
         </div>
     </div>
 
@@ -242,7 +241,7 @@
             </div>
             <h3 class="font-amiri text-2xl font-bold text-[#2C2925] mb-1">موعد الحفل</h3>
             <p class="text-base font-medium text-[#9E7B36] mb-1">يوم الجمعة الموافق ٢٥ ديسمبر ٢٠٢٦</p>
-            <p class="text-xs text-[#6E685F] mb-6">سيتم تحديث ساعة الحضور قريباً</p>
+            <p class="text-xs text-[#6E685F] mb-6">يسعدنا حضوركم الساعة 5:00 مساءً</p>
 
             <!-- Countdown Grid -->
             <div class="grid grid-cols-4 gap-2.5 sm:gap-3 max-w-sm mx-auto mb-6" dir="ltr">
@@ -400,8 +399,8 @@
             }
         }
 
-        // Countdown Timer to December 25, 2026
-        const weddingDate = new Date('2026-12-25T20:00:00+03:00').getTime();
+        // Countdown Timer to December 25, 2026 at 5:00 PM (17:00)
+        const weddingDate = new Date('2026-12-25T17:00:00+03:00').getTime();
 
         function updateCountdown() {
             const now = new Date().getTime();
@@ -429,15 +428,15 @@
         updateCountdown();
         setInterval(updateCountdown, 1000);
 
-        // Generate & Download .ics Calendar Event
+        // Generate & Download .ics Calendar Event (5:00 PM - 10:00 PM AST)
         function downloadCalendarEvent() {
             const icsContent = [
                 'BEGIN:VCALENDAR',
                 'VERSION:2.0',
                 'PRODID:-//Wedding Invitation//Mohamed & Yomna//AR',
                 'BEGIN:VEVENT',
-                'DTSTART:20261225T170000Z',
-                'DTEND:20261225T220000Z',
+                'DTSTART:20261225T140000Z',
+                'DTEND:20261225T190000Z',
                 'SUMMARY:حفل زفاف محمد المهدى & يمنى أسامه',
                 'DESCRIPTION:نتشرف بدعوتكم لحضور حفل زفاف محمد المهدى ويمنى أسامه (استراحة رقم 5 للنساء واستراحة رقم 6 للرجال). الرابط: https://maps.app.goo.gl/xzbD9o7G72eZxYcf7?g_st=iw',
                 'LOCATION:استراحة رقم 5 للنساء واستراحة رقم 6 للرجال - https://maps.app.goo.gl/xzbD9o7G72eZxYcf7?g_st=iw',
@@ -456,4 +455,3 @@
     </script>
 </body>
 </html>
-
