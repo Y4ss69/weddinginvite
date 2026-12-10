@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>دعوة زفاف محمد المهدى & يمنى أسامه</title>
+    <title>دعوة زفاف محمد المهدي & يمنى أسامة</title>
 
     <meta property="og:title" content="دعوة حضور زفافنا">
     <meta property="og:description" content="يسعدنا دعوتكم لمشاركتنا فرحتنا">
@@ -165,11 +165,11 @@
 
             <!-- Couple Names -->
             <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#2C2925] leading-tight mb-2">
-                محمد المهدى
+                محمد المهدي
             </h1>
             <div class="font-amiri text-2xl text-[#C5A059] my-1">&amp;</div>
             <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#2C2925] leading-tight mb-6">
-                يمنى أسامه
+                يمنى أسامة
             </h1>
 
             <!-- Date Badge -->
@@ -230,11 +230,11 @@
             <!-- Names -->
             <div class="py-4 px-3 rounded-2xl bg-[#FAF7F2]/80 border border-[#C5A059]/20 mb-6">
                 <h2 class="font-amiri text-4xl sm:text-5xl font-bold gold-gradient-text leading-snug">
-                    محمد المهدى
+                    محمد المهدي
                 </h2>
                 <p class="font-amiri text-2xl text-[#C5A059] my-1">&amp;</p>
                 <h2 class="font-amiri text-4xl sm:text-5xl font-bold gold-gradient-text leading-snug">
-                    يمنى أسامه
+                    يمنى أسامة
                 </h2>
             </div>
 
@@ -333,7 +333,7 @@
                 دامت دياركم عامرة بالأفراح والمسرات
             </p>
             <p class="text-xs text-[#6E685F]">
-                محمد المهدى &amp; يمنى أسامه • ٢٥ / ١٢ / ٢٠٢٦
+                محمد المهدي &amp; يمنى أسامة • ٢٥ / ١٢ / ٢٠٢٦
             </p>
         </footer>
 
@@ -431,31 +431,6 @@
 
         updateCountdown();
         setInterval(updateCountdown, 1000);
-
-        // Generate & Download .ics Calendar Event (5:00 PM - 10:00 PM AST)
-        function downloadCalendarEvent() {
-            const icsContent = [
-                'BEGIN:VCALENDAR',
-                'VERSION:2.0',
-                'PRODID:-//Wedding Invitation//Mohamed & Yomna//AR',
-                'BEGIN:VEVENT',
-                'DTSTART:20261225T140000Z',
-                'DTEND:20261225T190000Z',
-                'SUMMARY:حفل زفاف محمد المهدى & يمنى أسامه',
-                'DESCRIPTION:نتشرف بدعوتكم لحضور حفل زفاف محمد المهدى ويمنى أسامه (استراحة رقم 5 للنساء واستراحة رقم 6 للرجال). الرابط: https://maps.app.goo.gl/xzbD9o7G72eZxYcf7?g_st=iw',
-                'LOCATION:استراحة رقم 5 للنساء واستراحة رقم 6 للرجال - https://maps.app.goo.gl/xzbD9o7G72eZxYcf7?g_st=iw',
-                'END:VEVENT',
-                'END:VCALENDAR'
-            ].join('\r\n');
-
-            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-            const link = document.createElement('a');
-            link.href = URL.createObjectURL(blob);
-            link.download = 'wedding-mohamed-yomna.ics';
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-        }
     </script>
 </body>
 </html>
