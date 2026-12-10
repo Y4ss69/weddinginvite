@@ -3,27 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>دعوة زفاف محمد المهدي & يمنى أسامة</title>
+    <title>دعوة زفاف محمد المهدي &amp; يمنى أسامة</title>
 
     <meta property="og:title" content="دعوة حضور زفافنا">
     <meta property="og:description" content="يسعدنا دعوتكم لمشاركتنا فرحتنا">
     <meta property="og:image" content="https://weddinginvitation.best/wedding-preview.jpg">
     <meta property="og:url" content="https://weddinginvitation.best/">
     <meta property="og:type" content="website">
-
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" type="image/png" href="./flowericon.png">
-    
-    <!-- Google Fonts: Amiri & Tajawal -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <style>
@@ -51,17 +45,20 @@
             padding: 0;
         }
 
+        /* Extra line height and vertical room prevent Arabic glyphs from being clipped. */
         .font-amiri {
             font-family: 'Amiri', serif;
+            line-height: 1.65 !important;
+            padding-top: 0.08em;
+            padding-bottom: 0.08em;
+            overflow: visible;
         }
 
-        /* Subtle Silk Paper Texture */
         .silk-pattern {
             background-image: radial-gradient(rgba(197, 160, 89, 0.12) 1px, transparent 1px);
             background-size: 24px 24px;
         }
 
-        /* Gold Shimmer Text */
         .gold-gradient-text {
             background: linear-gradient(135deg, #9E7B36 0%, #D4AF37 50%, #9E7B36 100%);
             -webkit-background-clip: text;
@@ -69,14 +66,13 @@
             -webkit-text-fill-color: transparent;
         }
 
-        /* Architectural Arch Frame */
         .arch-frame {
             border-radius: 180px 180px 24px 24px;
             border: 1px solid rgba(197, 160, 89, 0.45);
             box-shadow: 0 20px 50px rgba(44, 41, 37, 0.06), inset 0 0 0 6px #FFFFFF, inset 0 0 0 7px rgba(197, 160, 89, 0.25);
+            overflow: visible;
         }
 
-        /* Cover Screen Transition */
         #cover-screen {
             transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.9s;
         }
@@ -88,7 +84,6 @@
             pointer-events: none;
         }
 
-        /* Main Invitation Reveal */
         #main-invitation {
             opacity: 0;
             transform: translateY(20px);
@@ -100,18 +95,14 @@
             transform: translateY(0);
         }
 
-        /* Pulse Ring for Open Button */
         @keyframes softPulse {
             0% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.45); }
             70% { box-shadow: 0 0 0 14px rgba(197, 160, 89, 0); }
             100% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
         }
 
-        .btn-pulse {
-            animation: softPulse 2.4s infinite;
-        }
+        .btn-pulse { animation: softPulse 2.4s infinite; }
 
-        /* Audio Equalizer Bars */
         .eq-bar {
             width: 3px;
             background-color: var(--champagne-gold);
@@ -129,32 +120,30 @@
             100% { height: 16px; }
         }
 
-        /* Luxury Card */
         .luxury-card {
             background: rgba(255, 255, 255, 0.92);
             border: 1px solid rgba(197, 160, 89, 0.3);
             box-shadow: 0 12px 35px rgba(44, 41, 37, 0.04);
             backdrop-filter: blur(8px);
         }
+
+        /* Keep Arabic headings fully visible on narrow screens too. */
+        h1, h2, h3, p { overflow: visible; }
     </style>
 </head>
 <body class="silk-pattern min-h-screen selection:bg-[#E8D9B5] selection:text-[#2C2925]">
 
-    <!-- Audio file: keep nasheed.mp3 in the same folder as this HTML file -->
+    <!-- Keep nasheed.mp3 in the same folder as this HTML file. -->
     <audio id="wedding-audio" loop preload="auto">
         <source src="./nasheed.mp3" type="audio/mpeg">
         Your browser does not support audio playback.
     </audio>
 
-    <!-- ========================================== -->
-    <!-- 1. COVER SCREEN (ARCHITECTURAL ARCH)       -->
-    <!-- ========================================== -->
+    <!-- COVER SCREEN -->
     <div id="cover-screen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FAF7F2] silk-pattern">
-        <div class="arch-frame bg-white/95 w-full max-w-md px-6 py-12 text-center relative overflow-hidden">
-            
-            <!-- Top Minimal Floral Ornament SVG -->
+        <div class="arch-frame bg-white/95 w-full max-w-md px-6 py-12 text-center relative">
             <div class="flex justify-center mb-5 text-[#C5A059]">
-                <svg width="64" height="32" viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <svg width="64" height="32" viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                     <path d="M32 4C32 4 27 14 16 16C27 18 32 28 32 28C32 28 37 18 48 16C37 14 32 4 32 4Z" stroke="currentColor" stroke-width="1.2"/>
                     <circle cx="32" cy="16" r="2.5" fill="currentColor"/>
                     <path d="M4 16H14M50 16H60" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
@@ -163,37 +152,31 @@
 
             <p class="text-xs tracking-[0.2em] text-[#9E7B36] font-medium mb-3">دعوة زفاف</p>
 
-            <!-- Couple Names -->
-            <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#2C2925] leading-tight mb-2">
+            <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#2C2925] leading-[1.65] mb-2">
                 محمد المهدي
             </h1>
             <div class="font-amiri text-2xl text-[#C5A059] my-1">&amp;</div>
-            <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#2C2925] leading-tight mb-6">
+            <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#2C2925] leading-[1.65] mb-6">
                 يمنى أسامة
             </h1>
 
-            <!-- Date Badge -->
             <div class="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-[#FAF7F2] border border-[#C5A059]/35 text-sm text-[#6E685F] mb-8">
                 <span>الجمعة</span>
                 <span class="w-1.5 h-1.5 rounded-full bg-[#C5A059]"></span>
                 <span class="font-bold text-[#2C2925]">٢٥ ديسمبر ٢٠٢٦</span>
             </div>
 
-            <!-- Open Invitation Button -->
             <div>
-                <button id="open-btn" onclick="openInvitation()" class="btn-pulse group relative inline-flex items-center justify-center gap-3 px-9 py-4 rounded-full bg-gradient-to-r from-[#B38E46] via-[#C5A059] to-[#B38E46] text-white font-medium text-base shadow-lg hover:shadow-xl transition-all duration-300 active:scale-95 cursor-pointer">
+                <button id="open-btn" type="button" onclick="openInvitation()" class="btn-pulse group relative inline-flex items-center justify-center gap-3 px-9 py-4 rounded-full bg-gradient-to-r from-[#B38E46] via-[#C5A059] to-[#B38E46] text-white font-medium text-base shadow-lg hover:shadow-xl transition-all duration-300 active:scale-95 cursor-pointer">
                     <span>افتح الدعوة</span>
                     <i data-lucide="sparkles" class="w-4 h-4 transition-transform group-hover:rotate-12"></i>
                 </button>
             </div>
-
         </div>
     </div>
 
-    <!-- ========================================== -->
-    <!-- FLOATING AUDIO CONTROL BUTTON              -->
-    <!-- ========================================== -->
-    <button id="audio-toggle-btn" onclick="toggleAudio()" aria-label="التحكم بالصوت" class="fixed bottom-5 left-5 z-40 hidden items-center gap-2.5 px-4 py-2.5 rounded-full bg-white/95 border border-[#C5A059]/40 shadow-lg text-[#2C2925] text-xs font-medium backdrop-blur-md transition-all hover:border-[#C5A059]">
+    <!-- FLOATING AUDIO CONTROL -->
+    <button id="audio-toggle-btn" type="button" onclick="toggleAudio()" aria-label="التحكم بالصوت" class="fixed bottom-5 left-5 z-40 hidden items-center gap-2.5 px-4 py-2.5 rounded-full bg-white/95 border border-[#C5A059]/40 shadow-lg text-[#2C2925] text-xs font-medium backdrop-blur-md transition-all hover:border-[#C5A059]">
         <div id="eq-container" class="flex items-end gap-0.5 h-4">
             <span class="eq-bar h-2"></span>
             <span class="eq-bar h-3"></span>
@@ -203,21 +186,17 @@
         <span id="audio-status-text">إيقاف الصوت</span>
     </button>
 
-    <!-- ========================================== -->
-    <!-- 2. MAIN INVITATION CONTENT                 -->
-    <!-- ========================================== -->
+    <!-- MAIN INVITATION -->
     <main id="main-invitation" class="max-w-lg mx-auto px-4 py-10 sm:py-14 space-y-8">
 
         <!-- HERO CARD -->
-        <section class="luxury-card rounded-3xl p-7 sm:p-10 text-center relative overflow-hidden">
-            <!-- Top Corner Borders -->
+        <section class="luxury-card rounded-3xl p-7 sm:p-10 text-center relative overflow-visible">
             <div class="absolute top-3 right-3 w-8 h-8 border-t border-r border-[#C5A059]/50 rounded-tr-xl"></div>
             <div class="absolute top-3 left-3 w-8 h-8 border-t border-l border-[#C5A059]/50 rounded-tl-xl"></div>
             <div class="absolute bottom-3 right-3 w-8 h-8 border-b border-r border-[#C5A059]/50 rounded-br-xl"></div>
             <div class="absolute bottom-3 left-3 w-8 h-8 border-b border-l border-[#C5A059]/50 rounded-bl-xl"></div>
 
-            <!-- Quranic Verse -->
-            <p class="font-amiri text-xl sm:text-2xl text-[#9E7B36] leading-relaxed mb-4">
+            <p class="font-amiri text-xl sm:text-2xl text-[#9E7B36] leading-[1.65] mb-4">
                 ﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾
             </p>
 
@@ -227,32 +206,28 @@
                 بكل الحب والسرور، نتشرف بدعوتكم لمشاركتنا فرحتنا وحضور حفل زفافنا
             </p>
 
-            <!-- Names -->
             <div class="py-4 px-3 rounded-2xl bg-[#FAF7F2]/80 border border-[#C5A059]/20 mb-6">
-                <h2 class="font-amiri text-4xl sm:text-5xl font-bold gold-gradient-text leading-snug">
+                <h2 class="font-amiri text-4xl sm:text-4xl font-bold gold-gradient-text leading-[1.65]">
                     محمد المهدي
                 </h2>
                 <p class="font-amiri text-2xl text-[#C5A059] my-1">&amp;</p>
-                <h2 class="font-amiri text-4xl sm:text-5xl font-bold gold-gradient-text leading-snug">
+                <h2 class="font-amiri text-4xl sm:text-4xl font-bold gold-gradient-text leading-[1.65]">
                     يمنى أسامة
                 </h2>
             </div>
 
-            <p class="text-sm text-[#6E685F]">
-                تكتمل فرحتنا بحضوركم وتشريفكم لنا
-            </p>
+            <p class="text-sm text-[#6E685F]">تكتمل فرحتنا بحضوركم وتشريفكم لنا</p>
         </section>
 
-        <!-- DATE & COUNTDOWN SECTION -->
+        <!-- DATE & COUNTDOWN -->
         <section class="luxury-card rounded-3xl p-6 sm:p-8 text-center">
             <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#FAF7F2] border border-[#C5A059]/30 text-[#C5A059] mb-3">
                 <i data-lucide="calendar-heart" class="w-5 h-5"></i>
             </div>
             <h3 class="font-amiri text-2xl font-bold text-[#2C2925] mb-1">موعد الحفل</h3>
             <p class="text-base font-medium text-[#9E7B36] mb-1">يوم الجمعة الموافق ٢٥ ديسمبر ٢٠٢٦</p>
-            <p class="text-sm font-bold text-[#000000] mb-6">يسعدنا حضوركم الساعة 5:00 مساءً</p>
+            <p class="text-sm font-bold text-black mb-6">يسعدنا حضوركم الساعة 5:00 مساءً</p>
 
-            <!-- Countdown Grid -->
             <div class="grid grid-cols-4 gap-2.5 sm:gap-3 max-w-sm mx-auto mb-6" dir="ltr">
                 <div class="bg-[#FAF7F2] border border-[#C5A059]/25 rounded-2xl py-3 px-2">
                     <span id="cd-days" class="block font-amiri text-2xl sm:text-3xl font-bold text-[#2C2925]">00</span>
@@ -271,10 +246,9 @@
                     <span class="text-[11px] text-[#6E685F]">ثانية</span>
                 </div>
             </div>
-
         </section>
 
-        <!-- VENUE & QR CODE LOCATION SECTION -->
+        <!-- VENUE & QR CODE -->
         <section class="luxury-card rounded-3xl p-6 sm:p-8 text-center">
             <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#FAF7F2] border border-[#C5A059]/30 text-[#C5A059] mb-3">
                 <i data-lucide="map-pin" class="w-5 h-5"></i>
@@ -282,9 +256,7 @@
             <h3 class="font-amiri text-2xl font-bold text-[#2C2925] mb-2">مكان الحفل</h3>
             <p class="text-xs text-[#6E685F] mb-5">يرجى التوجه إلى الاستراحة المخصصة لكلٍّ من النساء والرجال</p>
 
-            <!-- Venue Split Cards (Women & Men Halls) -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-7">
-                <!-- Women Hall -->
                 <div class="bg-[#FAF7F2] border border-[#C5A059]/35 rounded-2xl p-4 flex flex-col items-center justify-center">
                     <span class="inline-flex items-center gap-1.5 text-xs font-medium text-[#9E7B36] bg-white px-3 py-1 rounded-full border border-[#C5A059]/20 mb-2">
                         <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#C5A059]"></i>
@@ -293,7 +265,6 @@
                     <p class="font-amiri text-xl font-bold text-[#2C2925]">استراحة رقم ٥</p>
                 </div>
 
-                <!-- Men Hall -->
                 <div class="bg-[#FAF7F2] border border-[#C5A059]/35 rounded-2xl p-4 flex flex-col items-center justify-center">
                     <span class="inline-flex items-center gap-1.5 text-xs font-medium text-[#9E7B36] bg-white px-3 py-1 rounded-full border border-[#C5A059]/20 mb-2">
                         <i data-lucide="users" class="w-3.5 h-3.5 text-[#C5A059]"></i>
@@ -303,13 +274,12 @@
                 </div>
             </div>
 
-            <!-- Interactive QR Code Box -->
             <div class="bg-white border border-[#C5A059]/35 rounded-2xl p-5 max-w-[260px] mx-auto shadow-sm mb-5">
                 <a href="https://maps.app.goo.gl/xzbD9o7G72eZxYcf7?g_st=iw" target="_blank" rel="noopener noreferrer" class="block group" title="اضغط لفتح الموقع على خرائط جوجل">
                     <div class="relative p-2 bg-[#FAF7F2] rounded-xl border border-[#C5A059]/20 overflow-hidden">
-                        <img 
-                            src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&color=2C2925&bgcolor=FAF7F2&margin=1&data=https%3A%2F%2Fmaps.app.goo.gl%2FxzbD9o7G72eZxYcf7%3Fg_st%3Diw" 
-                            alt="QR Code موقع الحفل" 
+                        <img
+                            src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&color=2C2925&bgcolor=FAF7F2&margin=1&data=https%3A%2F%2Fmaps.app.goo.gl%2FxzbD9o7G72eZxYcf7%3Fg_st%3Diw"
+                            alt="QR Code موقع الحفل"
                             class="w-44 h-44 mx-auto rounded-lg transition-transform duration-300 group-hover:scale-105"
                         >
                     </div>
@@ -319,7 +289,6 @@
                 </a>
             </div>
 
-            <!-- Direct Google Maps Button -->
             <a href="https://maps.app.goo.gl/xzbD9o7G72eZxYcf7?g_st=iw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-full bg-[#2C2925] hover:bg-[#3F3B36] text-white text-sm font-medium shadow-md transition-all">
                 <i data-lucide="navigation" class="w-4 h-4 text-[#C5A059]"></i>
                 <span>فتح الموقع في خرائط جوجل</span>
@@ -329,22 +298,16 @@
         <!-- FOOTER -->
         <footer class="text-center pt-4 pb-8 space-y-3">
             <div class="w-12 h-[1px] bg-[#C5A059]/50 mx-auto"></div>
-            <p class="font-amiri text-xl text-[#9E7B36]">
-                دامت دياركم عامرة بالأفراح والمسرات
-            </p>
-            <p class="text-xs text-[#6E685F]">
-                محمد المهدي &amp; يمنى أسامة • ٢٥ / ١٢ / ٢٠٢٦
-            </p>
+            <p class="font-amiri text-xl text-[#9E7B36]">دامت دياركم عامرة بالأفراح والمسرات</p>
+            <p class="text-xs text-[#6E685F]">محمد المهدي &amp; يمنى أسامة • ٢٥ / ١٢ / ٢٠٢٦</p>
         </footer>
-
     </main>
 
-    <!-- ========================================== -->
-    <!-- JAVASCRIPT LOGIC                           -->
-    <!-- ========================================== -->
     <script>
-        // Initialize Lucide Icons
-        lucide.createIcons();
+        // Initialize Lucide icons after the page markup has loaded.
+        if (window.lucide) {
+            lucide.createIcons();
+        }
 
         const audioEl = document.getElementById('wedding-audio');
         const coverScreen = document.getElementById('cover-screen');
@@ -353,16 +316,11 @@
         const eqContainer = document.getElementById('eq-container');
         const audioStatusText = document.getElementById('audio-status-text');
 
-        let isPlaying = false;
-
-        // Keep the audio button and equalizer in sync with the actual player state.
         function setPlayingState(playing) {
-            isPlaying = playing;
             eqContainer.classList.toggle('playing', playing);
             audioStatusText.textContent = playing ? 'إيقاف الصوت' : 'تشغيل الأنشودة';
         }
 
-        // Report missing files or unsupported audio formats in the browser console.
         audioEl.addEventListener('error', () => {
             setPlayingState(false);
             console.error('Could not load ./nasheed.mp3. Make sure the file exists beside the HTML file and is a valid MP3.');
@@ -372,7 +330,6 @@
         audioEl.addEventListener('pause', () => setPlayingState(false));
         audioEl.addEventListener('ended', () => setPlayingState(false));
 
-        // Opening the invitation is a user click, which allows the browser to start audio.
         async function openInvitation() {
             coverScreen.classList.add('opened');
             mainInvitation.classList.add('visible');
@@ -389,7 +346,6 @@
             }
         }
 
-        // The floating button lets guests pause or resume the nasheed.
         async function toggleAudio() {
             if (audioEl.paused) {
                 try {
@@ -403,11 +359,11 @@
             }
         }
 
-        // Countdown Timer to December 25, 2026 at 5:00 PM (17:00)
+        // Wedding date: December 25, 2026 at 5:00 PM Riyadh time.
         const weddingDate = new Date('2026-12-25T17:00:00+03:00').getTime();
 
         function updateCountdown() {
-            const now = new Date().getTime();
+            const now = Date.now();
             const distance = weddingDate - now;
 
             if (distance <= 0) {
